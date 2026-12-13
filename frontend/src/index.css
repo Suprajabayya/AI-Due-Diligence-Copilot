@@ -1,0 +1,61 @@
+
+:root {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    color: #e2e8f0;
+    background: #202b38;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+
+    --page: #202b38;
+    --surface: #293746;
+    --surface-2: #334456;
+    --surface-3: #3b4d60;
+    --border: #46586b;
+    --text: #e2e8f0;
+    --muted: #a8b5c4;
+    --subtle: #8191a3;
+    --accent: #a9bdce;
+    --accent-hover: #c1d0dc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: var(--page);
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+h1, h2, h3, h4, p {
+    margin-top: 0;
+}
+
+::selection {
+    background: #70869c;
+    color: white;
+}
