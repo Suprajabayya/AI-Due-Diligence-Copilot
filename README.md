@@ -1,5 +1,4 @@
 # AI-Due-Diligence-Copilot
-# AI Due Diligence Copilot
 
 An AI-powered document analysis application that helps users understand company reports and business documents through document-based question answering using Retrieval-Augmented Generation (RAG).
 
